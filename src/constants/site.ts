@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "RealStock",
   tagline: "Contenido audiovisual latinoamericano auténtico y premium",
-  url: "https://realstock.cl",
+  url: "https://www.realstock.cl",
   contact: {
     // No phone/email published on the public site at implementation time.
     phone: "",

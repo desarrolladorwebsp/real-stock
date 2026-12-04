@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Playfair_Display } from "next/font/google";
+import { siteConfig } from "@/constants/site";
 import "./globals.css";
 
 const inter = Inter({
@@ -25,7 +26,7 @@ const playfair = Playfair_Display({
    ════════════════════════════════════════════════════════════ */
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://realstock.vercel.app"),
+  metadataBase: new URL(siteConfig.url),
 
   title: {
     default: "RealStock — Contenido Audiovisual Latinoamericano Auténtico y Premium",
@@ -59,7 +60,7 @@ export const metadata: Metadata = {
     title: "RealStock — Contenido Audiovisual Latinoamericano Auténtico y Premium",
     description:
       "Tu fuente número uno de imágenes, videos y reels auténticos de Latinoamérica. Contenido real de alta calidad para marcas reales.",
-    url: "https://realstock.vercel.app",
+    url: siteConfig.url,
     siteName: "RealStock",
     locale: "es_CL",
     type: "website",
